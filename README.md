@@ -28,6 +28,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | [0162-find-peak-element](https://github.com/shreya1111/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shreya1111/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/shreya1111/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shreya1111/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/shreya1111/DSA/tree/master/0410-split-array-largest-sum) |
@@ -51,6 +52,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shreya1111/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/shreya1111/DSA/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/shreya1111/DSA/tree/master/0222-count-complete-tree-nodes) |
+| [0268-missing-number](https://github.com/shreya1111/DSA/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shreya1111/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/shreya1111/DSA/tree/master/0410-split-array-largest-sum) |
 | [0658-find-k-closest-elements](https://github.com/shreya1111/DSA/tree/master/0658-find-k-closest-elements) |
@@ -99,6 +101,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/shreya1111/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/shreya1111/DSA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/shreya1111/DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/shreya1111/DSA/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/shreya1111/DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -112,6 +115,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/shreya1111/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/shreya1111/DSA/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/shreya1111/DSA/tree/master/0904-fruit-into-baskets) |
@@ -132,6 +136,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | [0078-subsets](https://github.com/shreya1111/DSA/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/shreya1111/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/shreya1111/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/shreya1111/DSA/tree/master/0268-missing-number) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shreya1111/DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shreya1111/DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Combinatorics
@@ -155,6 +160,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | ------- |
 | [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shreya1111/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/shreya1111/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shreya1111/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/shreya1111/DSA/tree/master/0658-find-k-closest-elements) |
