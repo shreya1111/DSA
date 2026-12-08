@@ -26,6 +26,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shreya1111/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shreya1111/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/shreya1111/DSA/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shreya1111/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shreya1111/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -110,6 +111,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/shreya1111/DSA/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/shreya1111/DSA/tree/master/0904-fruit-into-baskets) |
@@ -144,12 +146,14 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/shreya1111/DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shreya1111/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/shreya1111/DSA/tree/master/0973-k-closest-points-to-origin) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shreya1111/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shreya1111/DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -181,6 +185,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/shreya1111/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/shreya1111/DSA/tree/master/0692-top-k-frequent-words) |
 ## Trie
@@ -277,4 +282,8 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/shreya1111/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
