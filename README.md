@@ -90,6 +90,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | [0112-path-sum](https://github.com/shreya1111/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/shreya1111/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/shreya1111/DSA/tree/master/0226-invert-binary-tree) |
+| [0547-number-of-provinces](https://github.com/shreya1111/DSA/tree/master/0547-number-of-provinces) |
 | [0994-rotting-oranges](https://github.com/shreya1111/DSA/tree/master/0994-rotting-oranges) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shreya1111/DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -258,6 +259,7 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 | [0226-invert-binary-tree](https://github.com/shreya1111/DSA/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreya1111/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/shreya1111/DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/shreya1111/DSA/tree/master/0547-number-of-provinces) |
 ## Binary Tree
 |  |
 | ------- |
@@ -294,4 +296,12 @@ Collection of Data Structures and Algorithms problems with solutions in Java.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shreya1111/DSA/tree/master/0169-majority-element) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/shreya1111/DSA/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/shreya1111/DSA/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
